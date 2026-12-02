@@ -23,7 +23,7 @@
       "times": "19:00,20:00"
     },
     "5": {
-      "facility": 3,
+      "facility": 1,
       "times": "11:00,12:00"
     },
     "6": {
@@ -31,7 +31,7 @@
       "fallback_enabled": true
     },
     "7": {
-      "facility": 3
+      "facility": 1
     }
   },
   "platform_overrides": {
