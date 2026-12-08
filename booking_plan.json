@@ -1,6 +1,6 @@
 {
   "defaults": {
-    "booking_start_time": "23:59:58",
+    "booking_start_time": "23:59:59",
     "enabled": true,
     "facility": 1,
     "times": "20:00,21:00",
@@ -38,6 +38,7 @@
   "platform_overrides": {
     "linux": {
       "defaults": {
+        "booking_start_time": "23:59:58",
         "delays": [
           0.1,
           0.2,
@@ -48,6 +49,7 @@
     },
     "arm": {
       "defaults": {
+        "booking_start_time": "23:59:59",
         "delays": [
           0.3,
           0.4,
@@ -58,6 +60,7 @@
     },
     "intel": {
       "defaults": {
+        "booking_start_time": "23:59:58",
         "delays": [
           0.0,
           0.1,
