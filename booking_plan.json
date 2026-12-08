@@ -1,5 +1,6 @@
 {
   "defaults": {
+    "booking_start_time": "23:59:58",
     "enabled": true,
     "facility": 1,
     "times": "20:00,21:00",
