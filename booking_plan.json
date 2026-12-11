@@ -38,11 +38,11 @@
   "platform_overrides": {
     "linux": {
       "defaults": {
-        "booking_start_time": "23:59:58",
+        "booking_start_time": "23:59:55",
         "delays": [
-          0.1,
-          0.2,
-          0.3
+          0.5,
+          0.6,
+          0.7
         ]
       },
       "weekly_plan": {}
@@ -60,10 +60,10 @@
     },
     "intel": {
       "defaults": {
-        "booking_start_time": "23:59:58",
+        "booking_start_time": "23:59:57",
         "delays": [
-          0.0,
-          0.1,
+          0.5,
+          0.4,
           0.2
         ]
       },
